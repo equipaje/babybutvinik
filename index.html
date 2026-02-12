@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby Shower — Elise & Dan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #2b2b2b;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 4rem 1.5rem;
+    }
+
+    .container {
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      color: #555;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      color: #c0392b;
+      line-height: 1.05;
+      margin-bottom: 2.5rem;
+      font-size: clamp(3rem, 8vw, 5rem);
+    }
+
+    .details {
+      font-size: 1.05rem;
+      line-height: 2;
+      margin-bottom: 2.5rem;
+      color: #333;
+    }
+
+    .details strong {
+      font-weight: 600;
+    }
+
+    .separator {
+      display: inline-block;
+      margin: 0 0.4em;
+      color: #c0392b;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .buttons a {
+      display: block;
+      padding: 0.9rem 1.5rem;
+      border: 2px solid #c0392b;
+      border-radius: 4px;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .btn-primary {
+      background: #c0392b;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #a93226;
+      border-color: #a93226;
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: #c0392b;
+    }
+
+    .btn-secondary:hover {
+      background: #c0392b;
+      color: #fff;
+    }
+
+    .rsvp-note {
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    .floral {
+      width: 120px;
+      margin: 2.5rem auto 0;
+      opacity: 0.8;
+    }
+
+    .floral img {
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="tagline">Join us for a baby shower celebrating</p>
+
+    <h1>elise &amp;<br>dan</h1>
+
+    <div class="details">
+      <strong>April 25, 2026</strong> at <strong>1 pm</strong><br>
+      64 7th Avenue<span class="separator">&bull;</span>Apt 4J<span class="separator">&bull;</span>Brooklyn
+    </div>
+
+    <div class="buttons">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdM0VqQUIMZiHxWNr61Ufd66KaPii9aZL6IGAeRfPQr2XzBHA/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn-primary">RSVP</a>
+      <a href="https://my.babylist.com/elise-livingston" target="_blank" rel="noopener" class="btn-secondary">Registry</a>
+      <a href="faqs.html" class="btn-secondary">FAQs</a>
+    </div>
+
+    <p class="rsvp-note">Kindly RSVP by April 15</p>
+
+    <div class="floral">
+      <img src="flower.png" alt="Floral decoration">
+    </div>
+  </div>
+</body>
+</html>
